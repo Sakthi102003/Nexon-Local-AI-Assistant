@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXON | AI SYSTEM</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script>
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="ui-container">
+        <!-- Header -->
+        <header>
+            <div class="logo">NEXON <span class="version">v1.0</span></div>
+            <div class="system-stats" id="sys-stats">
+                <span>CPU: <span id="cpu-val">--</span></span>
+                <span>RAM: <span id="ram-val">--</span></span>
+            </div>
+        </header>
+
+        <!-- Main Reactor Area -->
+        <main>
+            <div class="reactor-container">
+                <div class="reactor-ring ring-1"></div>
+                <div class="reactor-ring ring-2"></div>
+                <div class="reactor-ring ring-3"></div>
+                <div class="reactor-core" id="reactor-core">
+                    <div class="core-inner"></div>
+                </div>
+            </div>
+            
+            <div class="status-display">
+                <h2 id="status-text">SYSTEM OFFLINE</h2>
+            </div>
+        </main>
+
+        <!-- Chat Log -->
+        <section class="log-panel">
+            <div class="log-header">COMMAND LOG</div>
+            <div class="log-content" id="chat-log">
+                <!-- Messages go here -->
+                <div class="log-entry system">Initializing UI Protocol...</div>
+            </div>
+        </section>
+
+        <!-- Controls -->
+        <footer>
+            <button id="toggle-btn" class="cyber-btn">PAUSE LISTENING</button>
+        </footer>
+    </div>
+    
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

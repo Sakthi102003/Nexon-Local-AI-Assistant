@@ -1,0 +1,31 @@
+2026-01-06 16:10:18,305 - Nexon - INFO - Calibrating microphone for ambient noise...
+2026-01-06 16:10:20,318 - Nexon - INFO - Calibration complete.
+2026-01-06 16:10:26,239 - Nexon - INFO - Memory database initialized.
+2026-01-06 16:10:26,240 - Nexon - INFO - Nexon Speaking: Nexon Online.
+2026-01-06 16:33:39,335 - Nexon - INFO - Calibrating microphone for ambient noise...
+2026-01-06 16:33:41,351 - Nexon - INFO - Calibration complete.
+2026-01-06 16:33:45,650 - Nexon - INFO - Memory database initialized.
+2026-01-06 16:33:45,652 - Nexon - INFO - Nexon Speaking: Nexon Online.
+2026-01-06 16:33:50,980 - Nexon - DEBUG - Recognized: hello nex
+2026-01-06 16:33:57,255 - Nexon - DEBUG - Recognized: hello
+2026-01-06 16:34:34,812 - Nexon - DEBUG - Recognized: hello nexon
+2026-01-06 16:35:28,137 - Nexon - INFO - Nexon Speaking:  Hello there! How can I assist you today?
+2026-01-06 16:38:58,688 - Nexon - INFO - Calibrating microphone for ambient noise...
+2026-01-06 16:39:00,709 - Nexon - INFO - Calibration complete.
+2026-01-06 16:39:12,831 - Nexon - INFO - Memory database initialized.
+2026-01-06 16:39:42,357 - Nexon - INFO - Calibrating microphone for ambient noise...
+2026-01-06 16:39:44,372 - Nexon - INFO - Calibration complete.
+2026-01-06 16:39:50,554 - Nexon - INFO - Memory database initialized.
+2026-01-06 16:39:53,559 - Nexon - INFO - Nexon Speaking: Nexon Online.
+2026-01-06 16:39:59,822 - Nexon - DEBUG - Recognized: nexon
+2026-01-06 16:40:00,054 - Nexon - INFO - Nexon Speaking: Yes?
+2026-01-06 16:40:08,584 - Nexon - DEBUG - Recognized: open vs code
+2026-01-06 16:43:08,683 - Nexon - INFO - Calibrating microphone for ambient noise...
+2026-01-06 16:43:10,702 - Nexon - INFO - Calibration complete.
+2026-01-06 16:43:14,963 - Nexon - INFO - Memory database initialized.
+2026-01-06 16:43:15,693 - Nexon - INFO - Starting Background Loop
+2026-01-06 16:43:15,694 - Nexon - INFO - Nexon Speaking: Nexon Interface Ready.
+2026-01-06 16:43:17,322 - Nexon - INFO - Client connected to Web UI
+2026-01-06 16:43:17,456 - Nexon - INFO - UI requested listening start
+2026-01-06 16:44:43,698 - Nexon - INFO - UI requested listening stop
+2026-01-06 16:44:44,755 - Nexon - INFO - UI requested listening start

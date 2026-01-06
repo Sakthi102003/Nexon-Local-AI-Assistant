@@ -1,0 +1,11 @@
+SpeechRecognition
+pyaudio
+pyttsx3
+ollama
+psutil
+colorama
+rich
+openai
+opencv-python
+pyautogui
+pillow
